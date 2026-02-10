@@ -1,0 +1,228 @@
+/* ---------- General Body ---------- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #6C63FF, #5DE1F6);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* ---------- Container for Forms ---------- */
+form {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+form:hover {
+  transform: translateY(-5px);
+}
+
+/* ---------- Headings ---------- */
+h2 {
+  margin-bottom: 25px;
+  color: #4B00FF;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+/* ---------- Input Fields ---------- */
+input {
+  display: block;
+  margin: 12px auto;
+  padding: 12px;
+  width: 85%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+  border-color: #4B00FF;
+  box-shadow: 0 0 8px rgba(75, 0, 255, 0.3);
+  outline: none;
+}
+
+/* ---------- Buttons ---------- */
+button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  width: 90%;
+  border: none;
+  border-radius: 8px;
+  background-color: #4B00FF;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #6C63FF;
+  transform: translateY(-2px);
+}
+
+/* ---------- Links ---------- */
+p a {
+  color: #4B00FF;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+p a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Dashboard Container ---------- */
+#userInfo {
+  margin-top: 25px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+#userInfo p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+/* ---------- Dashboard Welcome Message ---------- */
+#welcomeMsg {
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-align: center;
+}
+
+/* ---------- Logout Button ---------- */
+#logoutBtn {
+  margin-top: 20px;
+  background-color: #FF4B5C;
+}
+
+#logoutBtn:hover {
+  background-color: #FF6B7C;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 480px) {
+  form {
+    padding: 30px 20px;
+  }
+
+  input, button {
+    width: 95%;
+  }
+
+  #userInfo {
+    width: 95%;
+  }
+}
+
+/* ---------- Container ---------- */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 400px;
+  margin: auto;
+}
+
+/* ---------- Links under form ---------- */
+.form-link {
+  margin-top: 15px;
+  color: #fff; /* white for gradient background */
+  font-size: 14px;
+  text-align: center;
+}
+
+.form-link a {
+  color: #FFD700; /* bright gold/yellow link */
+  font-weight: bold;
+}
+
+.form-link a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Container ---------- */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+/* ---------- Dashboard Heading ---------- */
+#welcomeMsg {
+  font-size: 28px;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ---------- User Info Card ---------- */
+#userInfo {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* ---------- Logout Button ---------- */
+#logoutBtn {
+  padding: 12px 25px;
+  width: 100%;
+  background-color: #FF4B5C;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#logoutBtn:hover {
+  background-color: #FF6B7C;
+  transform: translateY(-2px);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 480px) {
+  .container {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  #userInfo {
+    padding: 20px;
+  }
+
+  #logoutBtn {
+    font-size: 15px;
+  }
+}
